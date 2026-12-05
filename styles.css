@@ -9,17 +9,29 @@ body {
 }
 
 header {
-  background-color: #333333;
-  color: white;
-  padding: 1rem;
+  background-color: #0a0def;
+  color: rgb(234, 13, 13);
+  padding: 0.20rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  
 }
 header div {
   display: flex;
   align-items: center;
   gap: 12px;
+  img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+nav a {
+  display: inline-block;
+  padding: 0 0.5rem;
+  color: white;
+  text-decoration: none;
 }
 
 
