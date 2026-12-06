@@ -3,10 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Site Name</title>
+  <title>PPG Cares</title>
+  <script>document.documentElement.classList.add("js");</script>
   <link rel="stylesheet" href="styles.css">
 </head>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <body>
+  <div class="ppg-starfield" aria-hidden="true">
+    <span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+    <span>✧</span><span>✦</span><span>✧</span><span>✦</span>
+  </div>
   <!--
     Group #: 1
     Section: DIT 2-2
@@ -14,50 +20,115 @@
     Members and roles:
       - Project Lead: Maria Isidoro
       - HTML Builder: Joshua P. Fadriquela
-      - CSS Stylist: Jonavel Canete 
-      - Layout Engineer: Ephraim Batan
-      - Content & QA:  
+      - CSS Stylist: Jonavel C. Canete 
+      - Layout Engineer: Ephraim Bathan
+      - Content & QA: Mariel Almazan
   -->
 
 <header>
-  <div class="brand">
-    <img src="images/logo.png" alt="Logo" class="logo">
-    <h3>PPG Cares</h3>
-  </div>
-
   <nav>
-    <a href="#about">Project</a>
-    <a href="#gallery">Org Facilitators</a>
-    <a href="#schedule">About us</a>
-    <a href="#contact">Contact</a>
+    <div class="brand">
+      <img src="images/logo.png" alt="Logo" class="logo">
+      <span>PPG Cares</span>
+    </div>
+    <a href="#about">About Us</a>
+    <a href="#gallery">Facilitators</a>
+    <a href="#projects">Projects</a>
+    <a href="#programs">Programs</a>
+    <span class="button-wrap">
+      <a href="#contact" class="button">
+        <span class="inner" aria-hidden="true"></span>
+        <span>Get Involved</span>
+      </a>
+    </span>
   </nav>
 </header>
 
   <main>
     <section id="hero">
-      <h2>Your catchy tagline</h2>
-      <p>One sentence about your theme.</p>
+      <h1>Special care for <br><span>special ones.</span></h1>
+      <p>Together, we build a more inclusive and <br> compassionate community where <br>everyone feels valued.</p>
     </section>
 
     <section id="about">
-      <h2>About</h2>
-      <p>Write 2-3 sentences here.</p>
+      <h2>About PPG Cares</h2>
+      <p>We are a student-led advocacy organization dedicated to fostering empathy, accessibility, and genuine inclusion across our campus and local community. Through peer support, awareness campaigns, and hands-on volunteer efforts, we unite students to build a compassionate environment where everyone belongs.</p>
     </section>
+
+    
+    <div class = "gallery-title">
+    <h2>⋆˚࿔  Meet the Organization Members!  ⋆˚࿔</h2> 
+    </div>
+
 
     <section id="gallery">
       <div class="card">
-        <img src="images/photo1.jpg" alt="Describe the photo">
-        <h3>Item 1</h3>
-        <p>Short description.</p>
+        <img src="images/photo1.png" alt="Ephraim Bathan">
+        <div class="card-info">
+          <h3>Ephraim Bathan</h3>
+          <p>?</p>
+        </div>
       </div>
+
+      <div class="card">
+        <img src="images/photo2.png" alt="Jonavel Cañete">
+        <div class="card-info">
+          <h3>Jonavel Cañete</h3>
+          <p>?</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/photo3.jpg" alt="Maria Isidoro">
+        <div class="card-info">
+          <h3>Maria Isidoro</h3>
+          <p>?</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/photo4.jpg" alt="Mariel Almazan">
+        <div class="card-info">
+          <h3>Mariel Almazan</h3>
+          <p>?</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/photo5.png" alt="Joshua Fadriquela">
+        <div class="card-info">
+          <h3>Joshua Fadriquela</h3>
+          <p>?</p>
+        </div>
+      </div>
+
       <!-- Add at least 2 more cards -->
+       
+    </section>
+      <section id="projects">
+      <div class = "projects-title">
+      <h2>Our Projects</h2>
+      <p>Our initiatives center on creating accessible programs, support tools, and outreach activities tailored to the unique needs of individuals who deserve specialized care. Every project is designed to remove everyday barriers, encourage meaningful connection, and ensure that every person feels seen, supported, and valued.</p>
     </section>
 
-    <section id="schedule">
-      <h2>Schedule</h2>
+    <div class = "project-gallery">
+      <h2></h2>
+
+    </div>
+
+
+
+
+  
+      <section id="schedule۫">
+      <div class = "schedule-title">
+      <h2>Program Schedule</h2>
+      </div>
       <table>
-        <tr><th>Item</th><th>Details</th></tr>
-        <tr><td>...</td><td>...</td></tr>
+        <tr><th>PROGRAM</th><th>DATE</th><th>TIME</th><th>LOCATION</th></tr>
+        <tr><td>...</td><td>...</td><td>...</td><td>...</td></tr>
+        <tr><td>...</td><td>...</td><td>...</td><td>...</td></tr>
+        <tr><td>...</td><td>...</td><td>...</td><td>...</td></tr>
       </table>
     </section>
   </main>
@@ -66,5 +137,15 @@
     <p>Contact: your email or page</p>
     <p><small>&copy; 2026 Your Group Name. Photos: (credit your image sources)</small></p>
   </footer>
+  <script>
+    document.querySelectorAll(".button").forEach((button) => {
+      button.addEventListener("pointermove", (event) => {
+        const bounds = button.getBoundingClientRect();
+        button.style.setProperty("--mouse-x", `${event.clientX - bounds.left}px`);
+        button.style.setProperty("--mouse-y", `${event.clientY - bounds.top}px`);
+      });
+    });
+
+  </script>
 </body>
 </html>
