@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PPG Cares</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&family=Roboto:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ppg-starfield" aria-hidden="true">
+    <span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+    <span>✧</span><span>✦</span><span>✧</span><span>✦</span>
+  </div>
+  <!--
+    Group #: 1
+    Section: DIT 2-2
+    Theme: Student Org
+    Members and roles:
+      - Project Lead: Maria Isidoro
+      - HTML Builder: Joshua P. Fadriquela
+      - CSS Stylist: Jonavel C. Canete 
+      - Layout Engineer: Ephraim Bathan
+      - Content & QA: Mariel Almazan
+  -->
+
+<header>
+  <nav class="ppg-nav">
+    <div class="brand">
+      <img src="images/logo.png" alt="PPG Cares logo">
+      <span>PPG Cares</span>
+    </div>
+    <a href="#about">About Us</a>
+    <a href="#facilitators">Facilitators</a>
+    <a href="#projects">Projects</a>
+    <a href="#programs">Programs</a>
+    <span class="button-wrap">
+      <a href="#contact" class="button">
+        <span class="inner" aria-hidden="true"></span>
+        <span>Get Involved</span>
+      </a>
+    </span>
+  </nav>
+</header>
+
+  <main>
+    <section id="hero">
+      <h1>Special care for <br><span>special ones.</span></h1>
+      <p>Together, we build a more inclusive and <br> compassionate community where <br>everyone feels valued.</p>
+    </section>
+
+    <section id="about">
+      <h2>About PPG Cares</h2>
+      <p>We are a student-led advocacy organization committed to <strong>empathy, accessibility, and genuine inclusion</strong> across our campus and local community.</p>
+      <p>We bring students together through:</p>
+      <ul class="about-initiatives">
+        <li>Peer support and connection</li>
+        <li>Awareness campaigns</li>
+        <li>Hands-on volunteer efforts</li>
+      </ul>
+      <p>Together, we build a compassionate environment where <em>everyone belongs</em> and every person feels <mark>seen, supported, and valued</mark>.</p>
+    </section>
+
+    
+    <div class="gallery-title" id="facilitators">
+    <h2>⋆˚࿔  Meet the Organization Members!  ⋆˚࿔</h2> 
+    </div>
+
+
+    <section id="gallery">
+      <div class="card">
+        <img src="images/photo1.png" alt="Ephraim Bathan">
+        <div class="card-info">
+          <h3>Ephraim Bathan</h3>
+          <p>Layout Engineer</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/photo2.png" alt="Jonavel Cañete">
+        <div class="card-info">
+          <h3>Jonavel Cañete</h3>
+          <p>CSS Stylist</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/photo3.png" alt="Maria Isidoro">
+        <div class="card-info">
+          <h3>Maria Isidoro</h3>
+          <p>Project Lead</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/photo4.png" alt="Mariel Almazan">
+        <div class="card-info">
+          <h3>Mariel Almazan</h3>
+          <p>Content &amp; QA</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/photo5.png" alt="Joshua Fadriquela">
+        <div class="card-info">
+          <h3>Joshua Fadriquela</h3>
+          <p>HTML Builder</p>
+        </div>
+      </div>
+
+      <!-- Add at least 2 more cards -->
+    </section>
+    <section id="projects">
+      <div class="projects-title">
+      <h2>Our Projects</h2>
+      <div class="projects-description">
+        <p>Our initiatives center on creating accessible programs, support tools, and outreach activities tailored to the unique needs of individuals who deserve specialized care. Every project is designed to remove everyday barriers, encourage meaningful connection, and ensure that every person feels seen, supported, and valued.</p>
+      </div>
+      </div>
+    </section>
+
+    <div class="project-gallery" aria-label="PPG Cares project gallery">
+      <input type="radio" name="project-slide" id="project1" checked>
+      <label class="projcard projcard--outreach" for="project1">
+        <div class="projcard-icon">01</div>
+        <div class="projcard-info">
+          <h3>Inclusive Outreach</h3>
+          <p>Reaching special needs students and families through compassionate community programs.</p>
+        </div>
+      </label>
+
+      <input type="radio" name="project-slide" id="project2">
+      <label class="projcard projcard--support" for="project2">
+        <div class="projcard-icon">02</div>
+        <div class="projcard-info">
+          <h3>Peer Support</h3>
+          <p>Creating safe spaces for students to connect, share experiences, and feel valued.</p>
+        </div>
+      </label>
+
+      <input type="radio" name="project-slide" id="project3">
+      <label class="projcard projcard--accessibility" for="project3">
+        <div class="projcard-icon">03</div>
+        <div class="projcard-info">
+          <h3>Accessibility</h3>
+          <p>Removing everyday barriers through awareness, advocacy, and practical support.</p>
+        </div>
+      </label>
+
+      <input type="radio" name="project-slide" id="project4">
+      <label class="projcard projcard--community" for="project4">
+        <div class="projcard-icon">04</div>
+        <div class="projcard-info">
+          <h3>Community Care</h3>
+          <p>Building meaningful partnerships that strengthen inclusion beyond the campus.</p>
+        </div>
+      </label>
+
+      <input type="radio" name="project-slide" id="project5">
+      <label class="projcard projcard--volunteer" for="project5">
+        <div class="projcard-icon">05</div>
+        <div class="projcard-info">
+          <h3>Volunteer Action</h3>
+          <p>Turning empathy into hands on activities that help every person be seen and supported.</p>
+        </div>
+      </label>
+    </div>
+
+
+    <section id="programs">
+      <div class="schedule-title">
+      <h2>Program Schedule</h2>
+      </div>
+      <div class="schedule-table-wrap">
+        <table class="schedule-table">
+          <thead>
+            <tr><th scope="col">PROGRAM</th><th scope="col">DATE</th><th scope="col">TIME</th><th scope="col">LOCATION</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Inclusive Outreach</td><td>January 12, 2027</td><td>9:00 AM</td><td>PUP STA MESA (Main campus)</td></tr>
+            <tr><td>Peer Support</td><td>January 26, 2027</td><td>1:00 PM</td><td>PUP STA MESA (Main campus)</td></tr>
+            <tr><td>Accessibility Awareness</td><td>February 9, 2027</td><td>10:00 AM</td><td>PUP STA MESA (Main campus)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+
+    <footer class="site-footer" id="contact">
+        <div class="container footer-layout">
+            <div class="footer-information">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="" class="footer-logo">
+                    <div>
+                        <h2>PPG Cares</h2>
+                        <p>Special care for special ones.</p>
+                    </div>
+                </div>
+
+                <div class="footer-details">
+                    <div class="footer-column">
+                        <h3>Contact</h3>
+                        <p>PPGCares@gmail.com</p>
+                        <p>0912 345 6789</p>
+                    </div>
+
+                    <div class="footer-column">
+                        <h3>Social Media</h3>
+                        <p>Follow our official pages for announcements and updates.</p>
+                        <a href="https://www.pup.edu.ph/" target="_blank" rel="noopener noreferrer">Visit the PUP website ↗</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h3>Address</h3>
+                        <p>Anonas Street, Sta. Mesa, Manila, 1016 Metro Manila</p>
+                    </div>
+                </div>
+            </div>
+
+              <form class="contact-form" action="https://formspree.io/f/mkjbnayd" method="POST">
+                <p class="form-kicker">WE'D LOVE TO HEAR FROM YOU</p>
+                <h2>Send us a message</h2>
+                <p class="form-description">Have a question or want to get involved? Leave us a note.</p>
+
+                <div class="form-field">
+                    <label for="visitor-name">Your name</label>
+                    <input type="text" id="visitor-name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="visitor-email">Email address</label>
+                    <input type="email" id="visitor-email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="visitor-message">Your message</label>
+                    <textarea id="visitor-message" name="message" rows="3" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <button class="button form-button" type="submit">Send message <span aria-hidden="true">→</span></button>
+            </form>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© 2026 PPG Cares. All rights reserved.</p>
+            <p> Group 1 <span aria-hidden="true">♡</span></p>
+        </div>
+    </footer>
+
+
+
+
+  <script>
+    const contactForm = document.querySelector(".contact-form");
+    const contactFields = contactForm.querySelectorAll("input, textarea");
+    const formSubmitButton = contactForm.querySelector(".form-button");
+
+    const updateFormButton = () => {
+      const hasTyped = Array.from(contactFields).some((field) => field.value.trim() !== "");
+      formSubmitButton.classList.toggle("is-typed", hasTyped);
+    };
+
+    contactFields.forEach((field) => field.addEventListener("input", updateFormButton));
+    updateFormButton();
+
+    document.querySelectorAll(".button").forEach((button) => {
+      button.addEventListener("pointermove", (event) => {
+        const bounds = button.getBoundingClientRect();
+        button.style.setProperty("--mouse-x", `${event.clientX - bounds.left}px`);
+        button.style.setProperty("--mouse-y", `${event.clientY - bounds.top}px`);
+      });
+    });
+
+  </script>
+</body>
+</html>
