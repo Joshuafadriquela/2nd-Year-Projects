@@ -1,0 +1,115 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', system-ui;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+:root {
+  --button-pink: #F19ABC;
+  --edge-pink: #C2185B;
+  --edge-glow: #E6005A;
+}
+
+.button-wrap {
+  position: relative;
+  display: inline-flex;
+  isolation: isolate;
+  border-radius: 100px;
+  animation: rotate 3s linear infinite;
+}
+
+.button-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--angle),
+    transparent 0% 35%,
+    var(--edge-glow) 50%,
+    transparent 65% 100%
+  );
+  filter: blur(16px);
+  z-index: 0;
+}
+
+.button {
+  all: unset;
+  box-sizing: border-box;
+  font-size: 24px;
+  margin-top: 0;
+  padding: 14px 52px;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(var(--button-pink), var(--button-pink)) padding-box,
+    conic-gradient(
+      from var(--angle),
+      transparent 0% 40%,
+      var(--edge-pink) 50%,
+      transparent 60% 100%
+    ) border-box;
+  color: #fff;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  border-radius: 100px;
+  cursor: pointer;
+  isolation: isolate;
+}
+
+.button > span:not(.inner) {
+  position: relative;
+  font-family: "Roboto"; 
+  letter-spacing: 1px;
+  z-index: 1;
+  transition: 0.25s ease;
+}    
+
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: true;
+}
+
+.inner {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    65px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgb(255 255 255 / 0.35),
+    transparent 70%
+  );
+  border-radius: inherit;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.button:hover .inner {
+  opacity: 1;
+}
+
+@keyframes rotate {
+  0% {
+    --angle: 0deg;
+  }
+  100% {
+    --angle: 360deg;
+  }
+}
